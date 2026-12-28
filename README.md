@@ -1,6 +1,8 @@
 # Breast Cancer Detection using CNNs in TensorFlow
 
-**The model has been deployed on [HuggingFace Spaces](https://huggingface.co/spaces/MUmairAB/BreastCancerDetector-app), and a user-friendly web-based graphical user interface (GUI) has been developed using Gradio. Additionally, the model can also be employed in the Cloud through the "Hosted inference API" tab provided by [HuggingFace](https://huggingface.co/MUmairAB/Breast_Cancer_Detector)**
+**The trained model is published on [HuggingFace](https://huggingface.co/MUmairAB/Breast_Cancer_Detector). The [Gradio demo](https://huggingface.co/spaces/MUmairAB/BreastCancerDetector-app) on HuggingFace Spaces is currently offline.**
+
+**This is a learning project, not a medical device. Do not use it for diagnosis.**
 
 In this project, a Convolutional Neural Network (CNN) is employed for the purpose of detecting Breast Cancer. The algorithm takes patches of **Histopathological Images** of patients' breast tissues and utilizes CNNs to ascertain whether the breast tissues within the image patch contain **Invasive Ductal Carcinoma** (**IDC**) or not. By analyzing the individual patches instead of the entire breast image, our model enables precise detection of cancer tissues at a localized level.
 
@@ -32,7 +34,6 @@ For example:
 10253_idx5_x1351_y1101_class0.png
 ```
 
-- "u" is patient id
 - "u" is the patient ID (10253_idx5), 
 - "X" is the x-coordinate of where this patch was cropped from, 
 - "Y" is the y-coordinate of where this patch was cropped from, and 
@@ -65,7 +66,9 @@ Presented below is the comprehensive **Histopathological Image**, revealing the 
 
 # Conclusion
 
-The test data evaluation of the model yielded exceptional results, with a test accuracy of **87%**. This outcome is particularly impressive considering the small size of the dataset and the fact that the image patches were only 50x50 pixels, and the model was trained from scratch.
+The model reached a test accuracy of **87%** on 55,506 image patches. About 72% of these patches are IDC negative, so a model that always predicts the negative class would reach 72%.
+
+The patches were split randomly, so patches from the same patient can be in both the training and test datasets. The accuracy on new patients may therefore be lower.
 
 Furthermore, we discovered several key insights during the analysis:
 
