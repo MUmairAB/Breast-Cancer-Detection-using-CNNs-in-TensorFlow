@@ -66,9 +66,11 @@ Presented below is the comprehensive **Histopathological Image**, revealing the 
 
 # Conclusion
 
-The model reached a test accuracy of **87%** on 55,506 image patches. About 72% of these patches are IDC negative, so a model that always predicts the negative class would reach 72%.
+The model reached a test accuracy of **87%** on 55,506 image patches, with a ROC AUC of **0.926**. It finds 68% of the cancer patches and wrongly flags 6% of the healthy ones. About 72% of these patches are IDC negative, so a model that always predicts the negative class would reach 72%.
 
 The patches were split randomly, so patches from the same patient can be in both the training and test datasets. The accuracy on new patients may therefore be lower.
+
+These results are from the notebook, which was run again in December 2026. The saved model in `Trained Model` is from the first training in 2023, and its test accuracy is 87.2%.
 
 Furthermore, we discovered several key insights during the analysis:
 
@@ -76,4 +78,4 @@ In traditional Convolutional Neural Network (CNN) architectures, the number of f
 
 However, when we followed this conventional approach with our 50x50 input images, the accuracy on the test data was only **81%**, and the validation graph showed significant fluctuations. The reason being that we lost neary half of the information after the first layer of CNN. Because the image dimention was reduced to 23x23.
 
-By adopting a different filter configuration, specifically using 256 filters in each layer, we not only achieved a **6%** increase in accuracy but also observed more stable fluctuations in the validation graph. This indicates that the model consistently generated accurate predictions.
+By adopting a different filter configuration, specifically using 256 filters in each layer, we achieved a **6%** increase in accuracy. The validation accuracy still changes a lot between epochs, from about 72% to 87%, so we keep the model with the lowest validation loss.
