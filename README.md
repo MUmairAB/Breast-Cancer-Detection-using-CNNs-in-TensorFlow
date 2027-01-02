@@ -1,6 +1,6 @@
 # Breast Cancer Detection using CNNs in TensorFlow
 
-**The trained model is published on [HuggingFace](https://huggingface.co/MUmairAB/Breast_Cancer_Detector). The [Gradio demo](https://huggingface.co/spaces/MUmairAB/BreastCancerDetector-app) on HuggingFace Spaces is currently offline.**
+**The trained model is published on [HuggingFace](https://huggingface.co/MUmairAB/Breast_Cancer_Detector). You can try it in the [Gradio demo](https://huggingface.co/spaces/MUmairAB/BreastCancerDetector-app) on HuggingFace Spaces.**
 
 **This is a learning project, not a medical device. Do not use it for diagnosis.**
 
